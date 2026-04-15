@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-neutral-bg text-neutral-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Minimal enterprise UI */
+  .btn-primary {
+    @apply bg-primary-deep hover:bg-primary-action text-white px-4 py-2 rounded-md font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-deep/50;
+  }
+  .btn-secondary {
+    @apply bg-white border border-neutral-border hover:bg-neutral-bg text-neutral-text px-4 py-2 rounded-md font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-neutral-border;
+  }
+  .card {
+    @apply bg-neutral-card border border-neutral-border rounded-lg shadow-soft overflow-hidden;
+  }
+}
